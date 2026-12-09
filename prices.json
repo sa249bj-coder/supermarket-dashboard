@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T19:53:39.383856+09:00",
+  "updated_at": "2026-12-09T20:13:24.167520+09:00",
   "stores": [
     {
       "id": "blooming_hibarigaoka_parco",
@@ -34,69 +34,13 @@
   ],
   "prices": [
     {
-      "name": "にんにく スペイン産 1コ",
+      "name": "にら 栃木県産などの国内産 1袋",
       "store_id": "blooming_hibarigaoka_parco",
-      "price_yen": 105,
-      "size": "",
-      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
-      "checked_at": "2026-12-08T19:53:39.383856+09:00",
-      "valid_until": "2026-12-08",
-      "sale": false,
-      "source_type": "featured_listing",
-      "listing_type": "featured",
-      "channel": "in_store",
-      "comparison_confidence": "unverified"
-    },
-    {
-      "name": "真あじ開き 国内産 1枚当り",
-      "store_id": "blooming_hibarigaoka_parco",
-      "price_yen": 105,
-      "size": "1枚",
-      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
-      "checked_at": "2026-12-08T19:53:39.383856+09:00",
-      "valid_until": "2026-12-08",
-      "sale": false,
-      "source_type": "featured_listing",
-      "listing_type": "featured",
-      "channel": "in_store",
-      "comparison_confidence": "unverified"
-    },
-    {
-      "name": "ぶなしめじ 長野県産 1パック",
-      "store_id": "blooming_hibarigaoka_parco",
-      "price_yen": 105,
-      "size": "1パック",
-      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
-      "checked_at": "2026-12-08T19:53:39.383856+09:00",
-      "valid_until": "2026-12-08",
-      "sale": false,
-      "source_type": "featured_listing",
-      "listing_type": "featured",
-      "channel": "in_store",
-      "comparison_confidence": "unverified"
-    },
-    {
-      "name": "イチオシ ! さつまいも 千葉県産などの国内産 1本",
-      "store_id": "blooming_hibarigaoka_parco",
-      "price_yen": 105,
-      "size": "1本",
-      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
-      "checked_at": "2026-12-08T19:53:39.383856+09:00",
-      "valid_until": "2026-12-08",
-      "sale": false,
-      "source_type": "featured_listing",
-      "listing_type": "featured",
-      "channel": "in_store",
-      "comparison_confidence": "unverified"
-    },
-    {
-      "name": "生しいたけ少量パック（菌床栽培） 岩手県産などの国内産 1袋",
-      "store_id": "blooming_hibarigaoka_parco",
-      "price_yen": 105,
+      "price_yen": 150,
       "size": "1袋",
       "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
-      "checked_at": "2026-12-08T19:53:39.383856+09:00",
-      "valid_until": "2026-12-08",
+      "checked_at": "2026-12-09T20:13:24.167520+09:00",
+      "valid_until": "2026-12-09",
       "sale": false,
       "source_type": "featured_listing",
       "listing_type": "featured",
@@ -104,13 +48,55 @@
       "comparison_confidence": "unverified"
     },
     {
-      "name": "豚肉 生姜焼き用（ロース）・超うす切り（ロース） メキシコ産又はアメリカ産 各100g当り",
+      "name": "ピーマン 宮崎県産などの国内産 1袋",
       "store_id": "blooming_hibarigaoka_parco",
-      "price_yen": 105,
+      "price_yen": 150,
+      "size": "1袋",
+      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
+      "checked_at": "2026-12-09T20:13:24.167520+09:00",
+      "valid_until": "2026-12-09",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "みかん（中） 愛媛県産などの国内産 1袋",
+      "store_id": "blooming_hibarigaoka_parco",
+      "price_yen": 495,
+      "size": "1袋",
+      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
+      "checked_at": "2026-12-09T20:13:24.167520+09:00",
+      "valid_until": "2026-12-09",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "ミニトマト 熊本県産などの国内産 1パック",
+      "store_id": "blooming_hibarigaoka_parco",
+      "price_yen": 322,
+      "size": "1パック",
+      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
+      "checked_at": "2026-12-09T20:13:24.167520+09:00",
+      "valid_until": "2026-12-09",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "牛豚挽肉（6:4）（解凍肉含む） 100g当り",
+      "store_id": "blooming_hibarigaoka_parco",
+      "price_yen": 160,
       "size": "100g",
       "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
-      "checked_at": "2026-12-08T19:53:39.383856+09:00",
-      "valid_until": "2026-12-08",
+      "checked_at": "2026-12-09T20:13:24.167520+09:00",
+      "valid_until": "2026-12-09",
       "sale": false,
       "source_type": "featured_listing",
       "listing_type": "featured",
@@ -118,13 +104,13 @@
       "comparison_confidence": "unverified"
     },
     {
-      "name": "にんにく スペイン産 1コ",
-      "store_id": "inageya_hoya_ekimae",
-      "price_yen": 105,
-      "size": "",
-      "source_url": "https://tokubai.co.jp/いなげや/292154",
-      "checked_at": "2026-12-08T19:53:39.383856+09:00",
-      "valid_until": "2026-12-08",
+      "name": "イチオシ ! 紅はるか 茨城県産などの国内産 1袋",
+      "store_id": "blooming_hibarigaoka_parco",
+      "price_yen": 322,
+      "size": "1袋",
+      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
+      "checked_at": "2026-12-09T20:13:24.167520+09:00",
+      "valid_until": "2026-12-09",
       "sale": false,
       "source_type": "featured_listing",
       "listing_type": "featured",
@@ -132,13 +118,13 @@
       "comparison_confidence": "unverified"
     },
     {
-      "name": "真あじ開き 国内産 1枚当り",
-      "store_id": "inageya_hoya_ekimae",
-      "price_yen": 105,
-      "size": "1枚",
-      "source_url": "https://tokubai.co.jp/いなげや/292154",
-      "checked_at": "2026-12-08T19:53:39.383856+09:00",
-      "valid_until": "2026-12-08",
+      "name": "国産美味豚 小間切れ・ブロック（肩） 各100g当り",
+      "store_id": "blooming_hibarigaoka_parco",
+      "price_yen": 160,
+      "size": "100g",
+      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
+      "checked_at": "2026-12-09T20:13:24.167520+09:00",
+      "valid_until": "2026-12-09",
       "sale": false,
       "source_type": "featured_listing",
       "listing_type": "featured",
@@ -146,13 +132,13 @@
       "comparison_confidence": "unverified"
     },
     {
-      "name": "ぶなしめじ 長野県産 1パック",
-      "store_id": "inageya_hoya_ekimae",
-      "price_yen": 105,
-      "size": "1パック",
-      "source_url": "https://tokubai.co.jp/いなげや/292154",
-      "checked_at": "2026-12-08T19:53:39.383856+09:00",
-      "valid_until": "2026-12-08",
+      "name": "日本海荒海育ち銀鮭切身（養殖・解凍） 鳥取県産 100g当り",
+      "store_id": "blooming_hibarigaoka_parco",
+      "price_yen": 387,
+      "size": "100g",
+      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
+      "checked_at": "2026-12-09T20:13:24.167520+09:00",
+      "valid_until": "2026-12-09",
       "sale": false,
       "source_type": "featured_listing",
       "listing_type": "featured",
@@ -160,27 +146,13 @@
       "comparison_confidence": "unverified"
     },
     {
-      "name": "イチオシ ! さつまいも 千葉県産などの国内産 1本",
+      "name": "にら 栃木県産などの国内産 1袋",
       "store_id": "inageya_hoya_ekimae",
-      "price_yen": 105,
-      "size": "1本",
-      "source_url": "https://tokubai.co.jp/いなげや/292154",
-      "checked_at": "2026-12-08T19:53:39.383856+09:00",
-      "valid_until": "2026-12-08",
-      "sale": false,
-      "source_type": "featured_listing",
-      "listing_type": "featured",
-      "channel": "in_store",
-      "comparison_confidence": "unverified"
-    },
-    {
-      "name": "生しいたけ少量パック（菌床栽培） 岩手県産などの国内産 1袋",
-      "store_id": "inageya_hoya_ekimae",
-      "price_yen": 105,
+      "price_yen": 150,
       "size": "1袋",
       "source_url": "https://tokubai.co.jp/いなげや/292154",
-      "checked_at": "2026-12-08T19:53:39.383856+09:00",
-      "valid_until": "2026-12-08",
+      "checked_at": "2026-12-09T20:13:24.167520+09:00",
+      "valid_until": "2026-12-09",
       "sale": false,
       "source_type": "featured_listing",
       "listing_type": "featured",
@@ -188,13 +160,97 @@
       "comparison_confidence": "unverified"
     },
     {
-      "name": "豚肉 生姜焼き用（ロース）・超うす切り（ロース） メキシコ産又はアメリカ産 各100g当り",
+      "name": "ピーマン 宮崎県産などの国内産 1袋",
       "store_id": "inageya_hoya_ekimae",
-      "price_yen": 105,
+      "price_yen": 150,
+      "size": "1袋",
+      "source_url": "https://tokubai.co.jp/いなげや/292154",
+      "checked_at": "2026-12-09T20:13:24.167520+09:00",
+      "valid_until": "2026-12-09",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "みかん（中） 愛媛県産などの国内産 1袋",
+      "store_id": "inageya_hoya_ekimae",
+      "price_yen": 495,
+      "size": "1袋",
+      "source_url": "https://tokubai.co.jp/いなげや/292154",
+      "checked_at": "2026-12-09T20:13:24.167520+09:00",
+      "valid_until": "2026-12-09",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "ミニトマト 熊本県産などの国内産 1パック",
+      "store_id": "inageya_hoya_ekimae",
+      "price_yen": 322,
+      "size": "1パック",
+      "source_url": "https://tokubai.co.jp/いなげや/292154",
+      "checked_at": "2026-12-09T20:13:24.167520+09:00",
+      "valid_until": "2026-12-09",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "牛豚挽肉（6:4）（解凍肉含む） 100g当り",
+      "store_id": "inageya_hoya_ekimae",
+      "price_yen": 160,
       "size": "100g",
       "source_url": "https://tokubai.co.jp/いなげや/292154",
-      "checked_at": "2026-12-08T19:53:39.383856+09:00",
-      "valid_until": "2026-12-08",
+      "checked_at": "2026-12-09T20:13:24.167520+09:00",
+      "valid_until": "2026-12-09",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "イチオシ ! 紅はるか 茨城県産などの国内産 1袋",
+      "store_id": "inageya_hoya_ekimae",
+      "price_yen": 322,
+      "size": "1袋",
+      "source_url": "https://tokubai.co.jp/いなげや/292154",
+      "checked_at": "2026-12-09T20:13:24.167520+09:00",
+      "valid_until": "2026-12-09",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "国産美味豚 小間切れ・ブロック（肩） 各100g当り",
+      "store_id": "inageya_hoya_ekimae",
+      "price_yen": 160,
+      "size": "100g",
+      "source_url": "https://tokubai.co.jp/いなげや/292154",
+      "checked_at": "2026-12-09T20:13:24.167520+09:00",
+      "valid_until": "2026-12-09",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "日本海荒海育ち銀鮭切身（養殖・解凍） 鳥取県産 100g当り",
+      "store_id": "inageya_hoya_ekimae",
+      "price_yen": 387,
+      "size": "100g",
+      "source_url": "https://tokubai.co.jp/いなげや/292154",
+      "checked_at": "2026-12-09T20:13:24.167520+09:00",
+      "valid_until": "2026-12-09",
       "sale": false,
       "source_type": "featured_listing",
       "listing_type": "featured",
@@ -2602,6 +2658,86 @@
       "item_key": "豚肉生姜焼き用(ロース)・超うす切り(ロース)メキシコ産又はアメリカ産各100g当り|100g|inageya_hoya_ekimae",
       "checked_day": "2026-12-08",
       "price_yen": 105
+    },
+    {
+      "item_key": "にら栃木県産などの国内産1袋|1袋|blooming_hibarigaoka_parco",
+      "checked_day": "2026-12-09",
+      "price_yen": 150
+    },
+    {
+      "item_key": "ピーマン宮崎県産などの国内産1袋|1袋|blooming_hibarigaoka_parco",
+      "checked_day": "2026-12-09",
+      "price_yen": 150
+    },
+    {
+      "item_key": "みかん(中)愛媛県産などの国内産1袋|1袋|blooming_hibarigaoka_parco",
+      "checked_day": "2026-12-09",
+      "price_yen": 495
+    },
+    {
+      "item_key": "ミニトマト熊本県産などの国内産1パック|1パック|blooming_hibarigaoka_parco",
+      "checked_day": "2026-12-09",
+      "price_yen": 322
+    },
+    {
+      "item_key": "牛豚挽肉(6:4)(解凍肉含む)100g当り|100g|blooming_hibarigaoka_parco",
+      "checked_day": "2026-12-09",
+      "price_yen": 160
+    },
+    {
+      "item_key": "イチオシ!紅はるか茨城県産などの国内産1袋|1袋|blooming_hibarigaoka_parco",
+      "checked_day": "2026-12-09",
+      "price_yen": 322
+    },
+    {
+      "item_key": "国産美味豚小間切れ・ブロック(肩)各100g当り|100g|blooming_hibarigaoka_parco",
+      "checked_day": "2026-12-09",
+      "price_yen": 160
+    },
+    {
+      "item_key": "日本海荒海育ち銀鮭切身(養殖・解凍)鳥取県産100g当り|100g|blooming_hibarigaoka_parco",
+      "checked_day": "2026-12-09",
+      "price_yen": 387
+    },
+    {
+      "item_key": "にら栃木県産などの国内産1袋|1袋|inageya_hoya_ekimae",
+      "checked_day": "2026-12-09",
+      "price_yen": 150
+    },
+    {
+      "item_key": "ピーマン宮崎県産などの国内産1袋|1袋|inageya_hoya_ekimae",
+      "checked_day": "2026-12-09",
+      "price_yen": 150
+    },
+    {
+      "item_key": "みかん(中)愛媛県産などの国内産1袋|1袋|inageya_hoya_ekimae",
+      "checked_day": "2026-12-09",
+      "price_yen": 495
+    },
+    {
+      "item_key": "ミニトマト熊本県産などの国内産1パック|1パック|inageya_hoya_ekimae",
+      "checked_day": "2026-12-09",
+      "price_yen": 322
+    },
+    {
+      "item_key": "牛豚挽肉(6:4)(解凍肉含む)100g当り|100g|inageya_hoya_ekimae",
+      "checked_day": "2026-12-09",
+      "price_yen": 160
+    },
+    {
+      "item_key": "イチオシ!紅はるか茨城県産などの国内産1袋|1袋|inageya_hoya_ekimae",
+      "checked_day": "2026-12-09",
+      "price_yen": 322
+    },
+    {
+      "item_key": "国産美味豚小間切れ・ブロック(肩)各100g当り|100g|inageya_hoya_ekimae",
+      "checked_day": "2026-12-09",
+      "price_yen": 160
+    },
+    {
+      "item_key": "日本海荒海育ち銀鮭切身(養殖・解凍)鳥取県産100g当り|100g|inageya_hoya_ekimae",
+      "checked_day": "2026-12-09",
+      "price_yen": 387
     }
   ]
 }
