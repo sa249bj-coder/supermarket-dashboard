@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T22:45:59.536421+09:00",
+  "updated_at": "2026-12-25T14:54:54.416332+09:00",
   "stores": [
     {
       "id": "blooming_hibarigaoka_parco",
@@ -34,13 +34,27 @@
   ],
   "prices": [
     {
-      "name": "パプリカ 韓国産などの外国産 1コ",
+      "name": "なると金時 徳島県産 1袋",
       "store_id": "blooming_hibarigaoka_parco",
-      "price_yen": 159,
+      "price_yen": 538,
+      "size": "1袋",
+      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
+      "checked_at": "2026-12-25T14:54:54.416332+09:00",
+      "valid_until": "2026-12-25",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "天然えび 12尾入",
+      "store_id": "blooming_hibarigaoka_parco",
+      "price_yen": 1393,
       "size": "",
       "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
-      "checked_at": "2026-12-24T22:45:59.536421+09:00",
-      "valid_until": "2026-12-24",
+      "checked_at": "2026-12-25T14:54:54.416332+09:00",
+      "valid_until": "2026-12-25",
       "sale": false,
       "source_type": "featured_listing",
       "listing_type": "featured",
@@ -48,69 +62,13 @@
       "comparison_confidence": "unverified"
     },
     {
-      "name": "いちごシャインミックス（カットフルーツ） 1パック",
-      "store_id": "blooming_hibarigaoka_parco",
-      "price_yen": 430,
-      "size": "1パック",
-      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
-      "checked_at": "2026-12-24T22:45:59.536421+09:00",
-      "valid_until": "2026-12-24",
-      "sale": false,
-      "source_type": "featured_listing",
-      "listing_type": "featured",
-      "channel": "in_store",
-      "comparison_confidence": "unverified"
-    },
-    {
-      "name": "食卓応援セレクト 玉名のミニトマト 熊本県産 1パック",
-      "store_id": "blooming_hibarigaoka_parco",
-      "price_yen": 322,
-      "size": "1パック",
-      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
-      "checked_at": "2026-12-24T22:45:59.536421+09:00",
-      "valid_until": "2026-12-24",
-      "sale": false,
-      "source_type": "featured_listing",
-      "listing_type": "featured",
-      "channel": "in_store",
-      "comparison_confidence": "unverified"
-    },
-    {
-      "name": "牛肉ステーキ（肩ロース） オーストラリア産 100g当り",
-      "store_id": "blooming_hibarigaoka_parco",
-      "price_yen": 430,
-      "size": "100g",
-      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
-      "checked_at": "2026-12-24T22:45:59.536421+09:00",
-      "valid_until": "2026-12-24",
-      "sale": false,
-      "source_type": "featured_listing",
-      "listing_type": "featured",
-      "channel": "in_store",
-      "comparison_confidence": "unverified"
-    },
-    {
-      "name": "シャインマスカット（少量） 山梨県産などの国内産 1パック",
-      "store_id": "blooming_hibarigaoka_parco",
-      "price_yen": 862,
-      "size": "1パック",
-      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
-      "checked_at": "2026-12-24T22:45:59.536421+09:00",
-      "valid_until": "2026-12-24",
-      "sale": false,
-      "source_type": "featured_listing",
-      "listing_type": "featured",
-      "channel": "in_store",
-      "comparison_confidence": "unverified"
-    },
-    {
-      "name": "食卓応援セレクト リーフレタス3種 山梨県産などの国内産 1袋",
+      "name": "奥入瀬の洗いごぼう 青森県産 1袋",
       "store_id": "blooming_hibarigaoka_parco",
       "price_yen": 214,
       "size": "1袋",
       "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
-      "checked_at": "2026-12-24T22:45:59.536421+09:00",
-      "valid_until": "2026-12-24",
+      "checked_at": "2026-12-25T14:54:54.416332+09:00",
+      "valid_until": "2026-12-25",
       "sale": false,
       "source_type": "featured_listing",
       "listing_type": "featured",
@@ -118,13 +76,55 @@
       "comparison_confidence": "unverified"
     },
     {
-      "name": "イチオシ ! 国産若鶏骨付き（もも）（解凍含む） 100g当り",
+      "name": "にんじん 千葉県産などの国内産 1袋",
+      "store_id": "blooming_hibarigaoka_parco",
+      "price_yen": 214,
+      "size": "1袋",
+      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
+      "checked_at": "2026-12-25T14:54:54.416332+09:00",
+      "valid_until": "2026-12-25",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "イチオシ ! 塩数の子 100g当り",
+      "store_id": "blooming_hibarigaoka_parco",
+      "price_yen": 1078,
+      "size": "100g",
+      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
+      "checked_at": "2026-12-25T14:54:54.416332+09:00",
+      "valid_until": "2026-12-25",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "食卓応援セレクト 穂付き筍水煮 鹿児島県産 100g当り",
+      "store_id": "blooming_hibarigaoka_parco",
+      "price_yen": 322,
+      "size": "100g",
+      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
+      "checked_at": "2026-12-25T14:54:54.416332+09:00",
+      "valid_until": "2026-12-25",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "国産若鶏（もも）（解凍含む） 100g当り ※エコパック・1kg袋・ハーフカットは除く。",
       "store_id": "blooming_hibarigaoka_parco",
       "price_yen": 160,
       "size": "100g",
       "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
-      "checked_at": "2026-12-24T22:45:59.536421+09:00",
-      "valid_until": "2026-12-24",
+      "checked_at": "2026-12-25T14:54:54.416332+09:00",
+      "valid_until": "2026-12-25",
       "sale": false,
       "source_type": "featured_listing",
       "listing_type": "featured",
@@ -132,41 +132,27 @@
       "comparison_confidence": "unverified"
     },
     {
-      "name": "お刺身用生アトランティックサーモン（養殖） チリ産 背さく（100g当り）",
-      "store_id": "blooming_hibarigaoka_parco",
-      "price_yen": 429,
-      "size": "100g",
-      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
-      "checked_at": "2026-12-24T22:45:59.536421+09:00",
-      "valid_until": "2026-12-24",
-      "sale": false,
-      "source_type": "featured_listing",
-      "listing_type": "featured",
-      "channel": "in_store",
-      "comparison_confidence": "unverified"
-    },
-    {
-      "name": "ホワイトマッシュルーム・ブラウンマッシュルーム 千葉県産などの国内産 各1パック",
-      "store_id": "blooming_hibarigaoka_parco",
-      "price_yen": 214,
-      "size": "1パック",
-      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
-      "checked_at": "2026-12-24T22:45:59.536421+09:00",
-      "valid_until": "2026-12-24",
-      "sale": false,
-      "source_type": "featured_listing",
-      "listing_type": "featured",
-      "channel": "in_store",
-      "comparison_confidence": "unverified"
-    },
-    {
-      "name": "パプリカ 韓国産などの外国産 1コ",
+      "name": "なると金時 徳島県産 1袋",
       "store_id": "inageya_hoya_ekimae",
-      "price_yen": 159,
+      "price_yen": 538,
+      "size": "1袋",
+      "source_url": "https://tokubai.co.jp/いなげや/292154",
+      "checked_at": "2026-12-25T14:54:54.416332+09:00",
+      "valid_until": "2026-12-25",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "天然えび 12尾入",
+      "store_id": "inageya_hoya_ekimae",
+      "price_yen": 1393,
       "size": "",
       "source_url": "https://tokubai.co.jp/いなげや/292154",
-      "checked_at": "2026-12-24T22:45:59.536421+09:00",
-      "valid_until": "2026-12-24",
+      "checked_at": "2026-12-25T14:54:54.416332+09:00",
+      "valid_until": "2026-12-25",
       "sale": false,
       "source_type": "featured_listing",
       "listing_type": "featured",
@@ -174,69 +160,13 @@
       "comparison_confidence": "unverified"
     },
     {
-      "name": "いちごシャインミックス（カットフルーツ） 1パック",
-      "store_id": "inageya_hoya_ekimae",
-      "price_yen": 430,
-      "size": "1パック",
-      "source_url": "https://tokubai.co.jp/いなげや/292154",
-      "checked_at": "2026-12-24T22:45:59.536421+09:00",
-      "valid_until": "2026-12-24",
-      "sale": false,
-      "source_type": "featured_listing",
-      "listing_type": "featured",
-      "channel": "in_store",
-      "comparison_confidence": "unverified"
-    },
-    {
-      "name": "食卓応援セレクト 玉名のミニトマト 熊本県産 1パック",
-      "store_id": "inageya_hoya_ekimae",
-      "price_yen": 322,
-      "size": "1パック",
-      "source_url": "https://tokubai.co.jp/いなげや/292154",
-      "checked_at": "2026-12-24T22:45:59.536421+09:00",
-      "valid_until": "2026-12-24",
-      "sale": false,
-      "source_type": "featured_listing",
-      "listing_type": "featured",
-      "channel": "in_store",
-      "comparison_confidence": "unverified"
-    },
-    {
-      "name": "牛肉ステーキ（肩ロース） オーストラリア産 100g当り",
-      "store_id": "inageya_hoya_ekimae",
-      "price_yen": 430,
-      "size": "100g",
-      "source_url": "https://tokubai.co.jp/いなげや/292154",
-      "checked_at": "2026-12-24T22:45:59.536421+09:00",
-      "valid_until": "2026-12-24",
-      "sale": false,
-      "source_type": "featured_listing",
-      "listing_type": "featured",
-      "channel": "in_store",
-      "comparison_confidence": "unverified"
-    },
-    {
-      "name": "シャインマスカット（少量） 山梨県産などの国内産 1パック",
-      "store_id": "inageya_hoya_ekimae",
-      "price_yen": 862,
-      "size": "1パック",
-      "source_url": "https://tokubai.co.jp/いなげや/292154",
-      "checked_at": "2026-12-24T22:45:59.536421+09:00",
-      "valid_until": "2026-12-24",
-      "sale": false,
-      "source_type": "featured_listing",
-      "listing_type": "featured",
-      "channel": "in_store",
-      "comparison_confidence": "unverified"
-    },
-    {
-      "name": "食卓応援セレクト リーフレタス3種 山梨県産などの国内産 1袋",
+      "name": "奥入瀬の洗いごぼう 青森県産 1袋",
       "store_id": "inageya_hoya_ekimae",
       "price_yen": 214,
       "size": "1袋",
       "source_url": "https://tokubai.co.jp/いなげや/292154",
-      "checked_at": "2026-12-24T22:45:59.536421+09:00",
-      "valid_until": "2026-12-24",
+      "checked_at": "2026-12-25T14:54:54.416332+09:00",
+      "valid_until": "2026-12-25",
       "sale": false,
       "source_type": "featured_listing",
       "listing_type": "featured",
@@ -244,41 +174,55 @@
       "comparison_confidence": "unverified"
     },
     {
-      "name": "イチオシ ! 国産若鶏骨付き（もも）（解凍含む） 100g当り",
+      "name": "にんじん 千葉県産などの国内産 1袋",
+      "store_id": "inageya_hoya_ekimae",
+      "price_yen": 214,
+      "size": "1袋",
+      "source_url": "https://tokubai.co.jp/いなげや/292154",
+      "checked_at": "2026-12-25T14:54:54.416332+09:00",
+      "valid_until": "2026-12-25",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "イチオシ ! 塩数の子 100g当り",
+      "store_id": "inageya_hoya_ekimae",
+      "price_yen": 1078,
+      "size": "100g",
+      "source_url": "https://tokubai.co.jp/いなげや/292154",
+      "checked_at": "2026-12-25T14:54:54.416332+09:00",
+      "valid_until": "2026-12-25",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "食卓応援セレクト 穂付き筍水煮 鹿児島県産 100g当り",
+      "store_id": "inageya_hoya_ekimae",
+      "price_yen": 322,
+      "size": "100g",
+      "source_url": "https://tokubai.co.jp/いなげや/292154",
+      "checked_at": "2026-12-25T14:54:54.416332+09:00",
+      "valid_until": "2026-12-25",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "国産若鶏（もも）（解凍含む） 100g当り ※エコパック・1kg袋・ハーフカットは除く。",
       "store_id": "inageya_hoya_ekimae",
       "price_yen": 160,
       "size": "100g",
       "source_url": "https://tokubai.co.jp/いなげや/292154",
-      "checked_at": "2026-12-24T22:45:59.536421+09:00",
-      "valid_until": "2026-12-24",
-      "sale": false,
-      "source_type": "featured_listing",
-      "listing_type": "featured",
-      "channel": "in_store",
-      "comparison_confidence": "unverified"
-    },
-    {
-      "name": "お刺身用生アトランティックサーモン（養殖） チリ産 背さく（100g当り）",
-      "store_id": "inageya_hoya_ekimae",
-      "price_yen": 429,
-      "size": "100g",
-      "source_url": "https://tokubai.co.jp/いなげや/292154",
-      "checked_at": "2026-12-24T22:45:59.536421+09:00",
-      "valid_until": "2026-12-24",
-      "sale": false,
-      "source_type": "featured_listing",
-      "listing_type": "featured",
-      "channel": "in_store",
-      "comparison_confidence": "unverified"
-    },
-    {
-      "name": "ホワイトマッシュルーム・ブラウンマッシュルーム 千葉県産などの国内産 各1パック",
-      "store_id": "inageya_hoya_ekimae",
-      "price_yen": 214,
-      "size": "1パック",
-      "source_url": "https://tokubai.co.jp/いなげや/292154",
-      "checked_at": "2026-12-24T22:45:59.536421+09:00",
-      "valid_until": "2026-12-24",
+      "checked_at": "2026-12-25T14:54:54.416332+09:00",
+      "valid_until": "2026-12-25",
       "sale": false,
       "source_type": "featured_listing",
       "listing_type": "featured",
@@ -3776,6 +3720,76 @@
       "item_key": "ホワイトマッシュルーム・ブラウンマッシュルーム千葉県産などの国内産各1パック|1パック|inageya_hoya_ekimae",
       "checked_day": "2026-12-24",
       "price_yen": 214
+    },
+    {
+      "item_key": "なると金時徳島県産1袋|1袋|blooming_hibarigaoka_parco",
+      "checked_day": "2026-12-25",
+      "price_yen": 538
+    },
+    {
+      "item_key": "天然えび12尾入||blooming_hibarigaoka_parco",
+      "checked_day": "2026-12-25",
+      "price_yen": 1393
+    },
+    {
+      "item_key": "奥入瀬の洗いごぼう青森県産1袋|1袋|blooming_hibarigaoka_parco",
+      "checked_day": "2026-12-25",
+      "price_yen": 214
+    },
+    {
+      "item_key": "にんじん千葉県産などの国内産1袋|1袋|blooming_hibarigaoka_parco",
+      "checked_day": "2026-12-25",
+      "price_yen": 214
+    },
+    {
+      "item_key": "イチオシ!塩数の子100g当り|100g|blooming_hibarigaoka_parco",
+      "checked_day": "2026-12-25",
+      "price_yen": 1078
+    },
+    {
+      "item_key": "食卓応援セレクト穂付き筍水煮鹿児島県産100g当り|100g|blooming_hibarigaoka_parco",
+      "checked_day": "2026-12-25",
+      "price_yen": 322
+    },
+    {
+      "item_key": "国産若鶏(もも)(解凍含む)100g当り※エコパック・1kg袋・ハーフカットは除く。|100g|blooming_hibarigaoka_parco",
+      "checked_day": "2026-12-25",
+      "price_yen": 160
+    },
+    {
+      "item_key": "なると金時徳島県産1袋|1袋|inageya_hoya_ekimae",
+      "checked_day": "2026-12-25",
+      "price_yen": 538
+    },
+    {
+      "item_key": "天然えび12尾入||inageya_hoya_ekimae",
+      "checked_day": "2026-12-25",
+      "price_yen": 1393
+    },
+    {
+      "item_key": "奥入瀬の洗いごぼう青森県産1袋|1袋|inageya_hoya_ekimae",
+      "checked_day": "2026-12-25",
+      "price_yen": 214
+    },
+    {
+      "item_key": "にんじん千葉県産などの国内産1袋|1袋|inageya_hoya_ekimae",
+      "checked_day": "2026-12-25",
+      "price_yen": 214
+    },
+    {
+      "item_key": "イチオシ!塩数の子100g当り|100g|inageya_hoya_ekimae",
+      "checked_day": "2026-12-25",
+      "price_yen": 1078
+    },
+    {
+      "item_key": "食卓応援セレクト穂付き筍水煮鹿児島県産100g当り|100g|inageya_hoya_ekimae",
+      "checked_day": "2026-12-25",
+      "price_yen": 322
+    },
+    {
+      "item_key": "国産若鶏(もも)(解凍含む)100g当り※エコパック・1kg袋・ハーフカットは除く。|100g|inageya_hoya_ekimae",
+      "checked_day": "2026-12-25",
+      "price_yen": 160
     }
   ]
 }
