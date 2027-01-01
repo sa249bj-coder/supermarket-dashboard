@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-31T23:30:24.798488+09:00",
+  "checked_at": "2027-01-01T15:46:02.942154+09:00",
   "sources": 5,
-  "items": 34,
+  "items": 0,
   "failed_all": false,
   "results": [
     {
       "source": "ブルーミングブルーミー ひばりが丘パルコ店・公開掲載商品",
-      "status": "ok",
-      "items": 17
+      "status": "no_valid_products",
+      "items": 0
     },
     {
       "source": "西友 ひばりヶ丘店・公開掲載商品",
@@ -16,8 +16,8 @@
     },
     {
       "source": "いなげや 保谷駅前店・公開掲載商品",
-      "status": "ok",
-      "items": 17
+      "status": "no_valid_products",
+      "items": 0
     },
     {
       "source": "西友 保谷店・公開掲載商品",
