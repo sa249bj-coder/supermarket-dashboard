@@ -1,5 +1,5 @@
 {
-  "updated_at": null,
+  "updated_at": "2027-01-02T15:01:22.826630+09:00",
   "stores": [
     {
       "id": "blooming_hibarigaoka_parco",
@@ -32,7 +32,148 @@
       "official_url": "https://gyomusuper.jp/shop/detail.php?sh_id=1274"
     }
   ],
-  "prices": [],
+  "prices": [
+    {
+      "name": "みかん 静岡県産などの国内産 1袋",
+      "store_id": "blooming_hibarigaoka_parco",
+      "price_yen": 626,
+      "size": "1袋",
+      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
+      "checked_at": "2027-01-02T15:01:22.826630+09:00",
+      "valid_until": "2027-01-02",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "白菜 茨城県産などの国内産 1/4切",
+      "store_id": "blooming_hibarigaoka_parco",
+      "price_yen": 193,
+      "size": "",
+      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
+      "checked_at": "2027-01-02T15:01:22.826630+09:00",
+      "valid_until": "2027-01-02",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "ネバリスター 青森県産などの国内産 100g当り",
+      "store_id": "blooming_hibarigaoka_parco",
+      "price_yen": 85,
+      "size": "100g",
+      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
+      "checked_at": "2027-01-02T15:01:22.826630+09:00",
+      "valid_until": "2027-01-02",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "本まぐろ中とろ入お刺身盛合せ 各3切6点盛",
+      "store_id": "blooming_hibarigaoka_parco",
+      "price_yen": 2149,
+      "size": "",
+      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
+      "checked_at": "2027-01-02T15:01:22.826630+09:00",
+      "valid_until": "2027-01-02",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "イチオシ ! 国産黒毛和牛うす切り（肩ロース）（解凍含む） 100g当り",
+      "store_id": "blooming_hibarigaoka_parco",
+      "price_yen": 1058,
+      "size": "100g",
+      "source_url": "https://tokubai.co.jp/ブルーミングブルーミー/169981",
+      "checked_at": "2027-01-02T15:01:22.826630+09:00",
+      "valid_until": "2027-01-02",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "みかん 静岡県産などの国内産 1袋",
+      "store_id": "inageya_hoya_ekimae",
+      "price_yen": 626,
+      "size": "1袋",
+      "source_url": "https://tokubai.co.jp/いなげや/292154",
+      "checked_at": "2027-01-02T15:01:22.826630+09:00",
+      "valid_until": "2027-01-02",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "白菜 茨城県産などの国内産 1/4切",
+      "store_id": "inageya_hoya_ekimae",
+      "price_yen": 193,
+      "size": "",
+      "source_url": "https://tokubai.co.jp/いなげや/292154",
+      "checked_at": "2027-01-02T15:01:22.826630+09:00",
+      "valid_until": "2027-01-02",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "ネバリスター 青森県産などの国内産 100g当り",
+      "store_id": "inageya_hoya_ekimae",
+      "price_yen": 85,
+      "size": "100g",
+      "source_url": "https://tokubai.co.jp/いなげや/292154",
+      "checked_at": "2027-01-02T15:01:22.826630+09:00",
+      "valid_until": "2027-01-02",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "本まぐろ中とろ入お刺身盛合せ 各3切6点盛",
+      "store_id": "inageya_hoya_ekimae",
+      "price_yen": 2149,
+      "size": "",
+      "source_url": "https://tokubai.co.jp/いなげや/292154",
+      "checked_at": "2027-01-02T15:01:22.826630+09:00",
+      "valid_until": "2027-01-02",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    },
+    {
+      "name": "イチオシ ! 国産黒毛和牛うす切り（肩ロース）（解凍含む） 100g当り",
+      "store_id": "inageya_hoya_ekimae",
+      "price_yen": 1058,
+      "size": "100g",
+      "source_url": "https://tokubai.co.jp/いなげや/292154",
+      "checked_at": "2027-01-02T15:01:22.826630+09:00",
+      "valid_until": "2027-01-02",
+      "sale": false,
+      "source_type": "featured_listing",
+      "listing_type": "featured",
+      "channel": "in_store",
+      "comparison_confidence": "unverified"
+    }
+  ],
   "price_history": [
     {
       "item_key": "ぶなしめじ長野県産1パック|1パック|blooming_hibarigaoka_parco",
@@ -4353,6 +4494,56 @@
       "item_key": "牛豚焼肉セット1パック400g入(100g当り本体価格373円)|1パック|inageya_hoya_ekimae",
       "checked_day": "2026-12-31",
       "price_yen": 1609
+    },
+    {
+      "item_key": "みかん静岡県産などの国内産1袋|1袋|blooming_hibarigaoka_parco",
+      "checked_day": "2027-01-02",
+      "price_yen": 626
+    },
+    {
+      "item_key": "白菜茨城県産などの国内産1/4切||blooming_hibarigaoka_parco",
+      "checked_day": "2027-01-02",
+      "price_yen": 193
+    },
+    {
+      "item_key": "ネバリスター青森県産などの国内産100g当り|100g|blooming_hibarigaoka_parco",
+      "checked_day": "2027-01-02",
+      "price_yen": 85
+    },
+    {
+      "item_key": "本まぐろ中とろ入お刺身盛合せ各3切6点盛||blooming_hibarigaoka_parco",
+      "checked_day": "2027-01-02",
+      "price_yen": 2149
+    },
+    {
+      "item_key": "イチオシ!国産黒毛和牛うす切り(肩ロース)(解凍含む)100g当り|100g|blooming_hibarigaoka_parco",
+      "checked_day": "2027-01-02",
+      "price_yen": 1058
+    },
+    {
+      "item_key": "みかん静岡県産などの国内産1袋|1袋|inageya_hoya_ekimae",
+      "checked_day": "2027-01-02",
+      "price_yen": 626
+    },
+    {
+      "item_key": "白菜茨城県産などの国内産1/4切||inageya_hoya_ekimae",
+      "checked_day": "2027-01-02",
+      "price_yen": 193
+    },
+    {
+      "item_key": "ネバリスター青森県産などの国内産100g当り|100g|inageya_hoya_ekimae",
+      "checked_day": "2027-01-02",
+      "price_yen": 85
+    },
+    {
+      "item_key": "本まぐろ中とろ入お刺身盛合せ各3切6点盛||inageya_hoya_ekimae",
+      "checked_day": "2027-01-02",
+      "price_yen": 2149
+    },
+    {
+      "item_key": "イチオシ!国産黒毛和牛うす切り(肩ロース)(解凍含む)100g当り|100g|inageya_hoya_ekimae",
+      "checked_day": "2027-01-02",
+      "price_yen": 1058
     }
   ]
 }
